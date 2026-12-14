@@ -36,11 +36,11 @@ USB线供电，，还可以利用排针接口Vin GND（DC 7-12V）供电。
 
 7.  直流电流每I/0引脚：40 mA
 
-8.  Flash内存：32kb其中2kb由bootloadere使用
+8.  Flash内存：32kb其中2kb由bootloader使用
 
 9.  SRAM：2KB
 
-10. KBEEPROM: 1KB
+10. EEPROM: 1KB
 
 11. 时钟速度：16 MHz
 
@@ -152,7 +152,7 @@ IIC通信端口：A4为SDA、A5为SCL
 你可以进入以下网址下载Arduino IDE：\ https://www.arduino.cc/en/software/
 进入到这里,根据自己电脑系统选择不同的下载软件\ |image3|
 
-就可以下载最新的2.3.4版本IDE了.如果出现下面了这个界面，就选择
+就可以下载最新的2.3.4版本IDE了.如果出现下面的这个界面，就选择
 |image4|\ ，直到他开始下载就可以啦 ，如果没有的话请直接忽略.!
 
 |image5|
